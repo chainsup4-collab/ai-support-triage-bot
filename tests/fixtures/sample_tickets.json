@@ -1,0 +1,11 @@
+{
+  "ticket_id": "tkt_sample_001",
+  "source": "intercom",
+  "subject": "Cannot export dashboard to PDF - 500 error",
+  "body": "Hi team, when I click Export → PDF on the new dashboard, it spins for 30 seconds then shows a 500 error. This is blocking our board meeting tomorrow. Account: Acme Corp (acme@example.com)",
+  "user_email": "user@acme.com",
+  "metadata": {
+    "plan": "Enterprise",
+    "user_id": "usr_456"
+  }
+}

@@ -1,0 +1,49 @@
+flowchart TD
+    %% Sources
+    A1[Email Webhook] --> B[Ingestion API\nFastAPI]
+    A2[Intercom Webhook] --> B
+    A3[Web Form] --> B
+
+    %% Processing
+    B --> C[Normalize & Validate\nPydantic]
+    C --> D[LLM Classifier\nType + Urgency + Product]
+    D --> E[Entity Extractor\nAccount, Error, Feature]
+    E --> F[KB Search\nVector + Keyword]
+    F --> G[Confidence Scoring]
+
+    %% Decision
+    G --> H{Confidence >= 0.85?}
+    H -->|Yes| I[Auto-Route +\nKB Suggestion]
+    H -->|No| J[Review Queue\nStreamlit UI + Slack]
+
+    %% Delivery
+    I --> K[Delivery Service\nIntercom/Email/Slack]
+    J --> K
+    K --> L[(PostgreSQL\nTickets, Logs, Metrics)]
+
+    %% Feedback Loop
+    J --> M[Corrections\nHuman Labels]
+    M --> N[Evaluation Script\nAccuracy Tracking]
+    N -.-> D
+
+    %% Observability
+    B -.-> O[Observability]
+    D -.-> O
+    K -.-> O
+    O --> O1[Structured JSON Logs]
+    O --> O2[Prometheus Metrics]
+    O --> O3[Grafana Dashboards]
+
+    %% Styling
+    classDef source fill:#e3f2fd,stroke:#1976d2,stroke-width:2px
+    classDef process fill:#fff3e0,stroke:#f57c00,stroke-width:2px
+    classDef decision fill:#fce4ec,stroke:#c2185b,stroke-width:2px
+    classDef output fill:#e8f5e9,stroke:#388e3c,stroke-width:2px
+    classDef feedback fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px
+    classDef observability fill:#eceff1,stroke:#546e7a,stroke-width:2px
+
+    class A1,A2,A3 source
+    class B,C,D,E,F,G,I,J,K,L process
+    class H decision
+    class M,N feedback
+    class O,O1,O2,O3 observability

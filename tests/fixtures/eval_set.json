@@ -1,0 +1,132 @@
+[
+  {
+    "ticket_id": "eval_001",
+    "source": "intercom",
+    "subject": "500 error when exporting dashboard to PDF",
+    "body": "Hi, when I click Export → PDF on the new dashboard, it spins for 30s then shows a 500 error. This is blocking our board meeting tomorrow. Account: Acme Corp",
+    "user_email": "user@acme.com",
+    "metadata": {"plan": "Enterprise"},
+    "expected": {
+      "ticket_type": "bug",
+      "urgency": "high",
+      "product_area": "dashboards"
+    }
+  },
+  {
+    "ticket_id": "eval_002",
+    "source": "email",
+    "subject": "Question about invoice INV-12345",
+    "body": "Hi team, I noticed a charge on our latest invoice for 'Additional Seats' but we didn't add any users last month. Can you explain? Account: Globex Inc",
+    "user_email": "billing@globex.com",
+    "metadata": {"plan": "Pro"},
+    "expected": {
+      "ticket_type": "billing",
+      "urgency": "medium",
+      "product_area": "billing"
+    }
+  },
+  {
+    "ticket_id": "eval_003",
+    "source": "web_form",
+    "subject": "Feature request: Dark mode for mobile app",
+    "body": "Would love to see a dark mode option in the mobile app. Our team works late and it would be easier on the eyes. Thanks!",
+    "user_email": "dev@startup.io",
+    "metadata": {"plan": "Free"},
+    "expected": {
+      "ticket_type": "feature_request",
+      "urgency": "low",
+      "product_area": "mobile"
+    }
+  },
+  {
+    "ticket_id": "eval_004",
+    "source": "intercom",
+    "subject": "How to set up SAML SSO with Okta?",
+    "body": "We're on Enterprise plan and want to configure SAML SSO using Okta. Can you share the configuration guide?",
+    "user_email": "admin@corp.com",
+    "metadata": {"plan": "Enterprise"},
+    "expected": {
+      "ticket_type": "question",
+      "urgency": "low",
+      "product_area": "authentication"
+    }
+  },
+  {
+    "ticket_id": "eval_005",
+    "source": "email",
+    "subject": "URGENT: Production API returning 500 for all requests",
+    "body": "Our integration stopped working 10 minutes ago. All API calls return 500. This is blocking our checkout flow. Account: MegaCorp",
+    "user_email": "engineering@megacorp.com",
+    "metadata": {"plan": "Enterprise"},
+    "expected": {
+      "ticket_type": "bug",
+      "urgency": "critical",
+      "product_area": "api"
+    }
+  },
+  {
+    "ticket_id": "eval_006",
+    "source": "web_form",
+    "subject": "Dashboard loading very slowly",
+    "body": "The new dashboard takes 30+ seconds to load. It used to be instant. We're on Pro plan. This is affecting our daily standups.",
+    "user_email": "pm@company.com",
+    "metadata": {"plan": "Pro"},
+    "expected": {
+      "ticket_type": "bug",
+      "urgency": "high",
+      "product_area": "performance"
+    }
+  },
+  {
+    "ticket_id": "eval_007",
+    "source": "intercom",
+    "subject": "Refund request for unused seats",
+    "body": "We reduced our team from 15 to 8 people but still getting charged for 15 seats. Invoice INV-9999. Need refund for the difference. Account: SmallBiz LLC",
+    "user_email": "owner@smallbiz.com",
+    "metadata": {"plan": "Pro"},
+    "expected": {
+      "ticket_type": "billing",
+      "urgency": "medium",
+      "product_area": "billing"
+    }
+  },
+  {
+    "ticket_id": "eval_008",
+    "source": "email",
+    "subject": "Add webhook for ticket created events",
+    "body": "We'd like to receive a webhook when tickets are created in our account so we can sync with our internal tool. Is this on the roadmap?",
+    "user_email": "dev@integration.io",
+    "metadata": {"plan": "Enterprise"},
+    "expected": {
+      "ticket_type": "feature_request",
+      "urgency": "low",
+      "product_area": "integrations"
+    }
+  },
+  {
+    "ticket_id": "eval_009",
+    "source": "web_form",
+    "subject": "Cannot login - password reset not working",
+    "body": "I've tried resetting my password 3 times but never receive the email. Checked spam. Need access ASAP for client demo today. Account: DemoCorp",
+    "user_email": "sales@democorp.com",
+    "metadata": {"plan": "Pro"},
+    "expected": {
+      "ticket_type": "bug",
+      "urgency": "high",
+      "product_area": "authentication"
+    }
+  },
+  {
+    "ticket_id": "eval_010",
+    "source": "intercom",
+    "subject": "Notification preferences not saving",
+    "body": "When I change my notification settings in the app and click save, it says saved but reverts on refresh. Tried in Chrome and Firefox.",
+    "user_email": "user@example.com",
+    "metadata": {"plan": "Free"},
+    "expected": {
+      "ticket_type": "bug",
+      "urgency": "medium",
+      "product_area": "notifications"
+    }
+  }
+]
